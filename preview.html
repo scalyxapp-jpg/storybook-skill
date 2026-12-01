@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{TITLE}}</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Georgia, serif;
+      }
+      body {
+        margin: 0;
+        background: #fbf6ea;
+        color: #29231d;
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+      }
+      main {
+        width: min(1100px, 94vw);
+        padding: 24px;
+      }
+      h1 {
+        font-size: 2rem;
+        margin: 0 0 12px;
+      }
+      img {
+        width: 100%;
+        aspect-ratio: 16/9;
+        object-fit: cover;
+        border-radius: 12px;
+        display: block;
+      }
+      p {
+        font-size: 1.15rem;
+        line-height: 1.6;
+        margin: 20px 0;
+        white-space: pre-line;
+      }
+      audio {
+        width: 100%;
+      }
+      a {
+        color: #7a5a2e;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>{{TITLE}}</h1>
+      <img src="{{ILLUSTRATION}}" alt="Illustration for {{TITLE}}" />
+      <p>{{STORY}}</p>
+      <audio controls src="{{NARRATION}}"></audio>
+      <p>
+        <small
+          >Made with
+          <a href="https://pollinations.ai/?ref=badge">Pollinations</a> ·
+          <a href="https://github.com/scalyxapp-jpg/storybook-skill"
+            >skill source</a
+          ></small
+        >
+      </p>
+    </main>
+  </body>
+</html>
