@@ -23,6 +23,7 @@ Ask for a one-sentence premise if the user did not give one. Then write a 60–1
 
 ```bash
 polli gen text "Write a 60-100 word picture-book scene about: <premise>. Three beats. Last line is a gentle closing line." \
+  --model z-ai/glm-5.3-flash \
   --system "You write warm, concrete picture-book prose. No headings, no rhyming, no moral." \
   --output story.txt
 ```
@@ -35,6 +36,7 @@ Turn the middle beat into one concrete visual sentence, then render it:
 
 ```bash
 polli gen image "<concrete scene>, picture-book illustration, warm gouache, softEdges, no text" \
+  --model tongyi-mai/z-image-turbo \
   --width 1280 --height 720 --output illustration.png
 ```
 
@@ -43,7 +45,7 @@ Use `--estimate` before generating if the user asked about cost. Inspect the fil
 ## 4. Narrate it
 
 ```bash
-polli gen audio "$(cat story.txt)" --voice nova --output narration.mp3
+polli gen audio "$(cat story.txt)" --model microsoft/mai-voice-2.1 --output narration.mp3
 ```
 
 Optional music bed, only when asked: `polli gen audio "gentle music box lullaby" --model elevenlabs/music-v2 --duration 20 --instrumental --output music.mp3`.
