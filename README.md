@@ -21,6 +21,17 @@ Read https://raw.githubusercontent.com/scalyxapp-jpg/storybook-skill/main/SKILL.
 | `narration.mp3`    | a Pollinations audio model    |
 | `storybook.html`   | assembled from `preview.html` |
 
+## Default models
+
+`SKILL.md` passes every model explicitly, so nothing depends on CLI defaults:
+
+| Step             | Model                      | Notes                                                  |
+| ---------------- | -------------------------- | ------------------------------------------------------ |
+| Scene text       | `z-ai/glm-5.3-flash`       | free, text endpoint                                    |
+| Illustration     | `tongyi-mai/z-image-turbo` | free, 1280×720 image                                   |
+| Narration        | `microsoft/mai-voice-2.1`  | free, default voice of the model                       |
+| Music (optional) | `elevenlabs/music-v2`      | paid-only; generated only when the user asks for music |
+
 See [`example/`](example/) for a finished page.
 
 ## Requirements
